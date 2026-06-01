@@ -22,9 +22,8 @@ Here is a breakdown of what I have implemented so far:
 ## 🛠️ Tools & Environment
 
 * **Language:** Embedded C & GNU Assembly
-* **Build System:** Makefiles / Command Line Compiler (`arm-none-eabi-gcc`)
-* **Platform:** *[Insert your microchip family here, e.g., STM32F4 / ARM Cortex-M4]*
-* **OS Environment:** Ubuntu Linux
+* **Build System:** STM32CubeIDE
+* **Platform:** *STM32F401RE Nucleo*
 
 ---
 

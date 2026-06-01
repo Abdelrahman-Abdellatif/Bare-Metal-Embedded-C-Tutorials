@@ -1,0 +1,5 @@
+../Src/gpio.c:9:6:button_init	1
+../Src/gpio.c:17:6:get_btn_state	2
+../Src/gpio.c:28:6:led_init	1
+../Src/gpio.c:38:6:led_on	1
+../Src/gpio.c:42:6:led_off	1
